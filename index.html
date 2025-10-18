@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PitchCraft - AI Startup Partner</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="auth-ui">
+            <h2>PitchCraft Login / Register</h2>
+            <p>Welcome to your personal AI startup partner. [cite: 8]</p>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <div class="btn-group">
+                <button id="signup-btn" class="btn btn-primary">Register</button>
+                <button id="login-btn" class="btn btn-secondary">Login</button>
+            </div>
+            <p id="auth-error" class="error-message"></p>
+        </div>
+
+        <div id="dashboard" class="hidden">
+            <header>
+                <h2 id="welcome-message"></h2>
+                <button id="logout-btn" class="btn btn-danger">Logout</button>
+            </header>
+
+            <div id="create-pitch-form">
+                <h3>Create New Pitch</h3>
+                <textarea id="idea-input" placeholder="Enter your startup idea here. Example: I want to build an app that connects students with mentors." rows="4"></textarea>
+                <button id="generate-pitch-btn" class="btn btn-success">Generate Pitch (Simulated)</button>
+            </div>
+            
+            <hr>
+            
+            <div id="generated-pitch" class="hidden">
+                <h3>Generated PitchCraft Output</h3>
+                
+                <div class="output-box">
+                    <p><strong>Startup Name:</strong> <span id="output-name"></span></p>
+                    <p><strong>Tagline:</strong> <span id="output-tagline"></span></p>
+                    <p><strong>Pitch:</strong> <span id="output-pitch"></span></p>
+                    <p><strong>Target Audience:</strong> <span id="output-audience"></span></p>
+                    <p><strong>Hero Copy:</strong> <span id="output-hero-copy"></span></p>
+                </div>
+
+                <div class="btn-group">
+                    <button id="save-pitch-btn" class="btn btn-primary">Save Pitch</button>
+                    <button id="new-pitch-btn" class="btn btn-secondary">Create New Pitch</button>
+                </div>
+            </div>
+
+            <div id="saved-pitches">
+                <h3>Saved Pitches</h3>
+                <ul id="pitches-list">
+                    </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+    
+    <script src="./app.js"></script>
+</body>
+</html>

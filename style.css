@@ -1,0 +1,130 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+h2, h3 {
+    color: #007bff;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+/* --- Form and Input Styling --- */
+input[type="email"], input[type="password"], textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    box-sizing: border-box; /* Padding aur border width mein shamil hon */
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* --- Button Styling --- */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 5px 5px 5px 0;
+    font-weight: 600;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+.btn-primary { background-color: #007bff; color: white; }
+.btn-secondary { background-color: #6c757d; color: white; }
+.btn-success { background-color: #28a745; color: white; }
+.btn-danger { background-color: #dc3545; color: white; float: right; }
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+}
+
+/* --- Dashboard Header --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* --- Pitch Output Section --- */
+.output-box {
+    background-color: #e9f7ef;
+    border: 1px solid #d4edda;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.output-box p {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.output-box strong {
+    color: #28a745;
+    min-width: 150px;
+    display: inline-block;
+}
+
+/* --- Saved Pitches --- */
+#pitches-list {
+    list-style: none;
+    padding: 0;
+}
+
+#pitches-list li {
+    background: #f8f9fa;
+    border-left: 5px solid #007bff;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.small-text {
+    font-size: 0.85em;
+    color: #6c757d;
+}
+
+.error-message {
+    color: #dc3545;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e9ecef;
+    margin: 25px 0;
+}
